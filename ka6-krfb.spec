@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	6.2.0
 %define		qtver		6.5.0
 %define		kaname		krfb
 Summary:	krfb
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications/Games
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	881580bef338dd870d93cb8cc5850bfe
+# Source0-md5:	c03e0ea28184b97d663ca5dd6f6e6f75
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6DBus-devel >= %{qtver}
@@ -122,6 +122,7 @@ rm -rf $RPM_BUILD_ROOT
 %{_libdir}/qt6/plugins/krfb/framebuffer/xcb.so
 %{_desktopdir}/org.kde.krfb.desktop
 %{_desktopdir}/org.kde.krfb.virtualmonitor.desktop
+%{_datadir}/config.kcfg/krfb.kcfg
 %{_iconsdir}/hicolor/48x48/apps/krfb.png
 %{_iconsdir}/hicolor/scalable/apps/krfb.svgz
 %{_datadir}/krfb
